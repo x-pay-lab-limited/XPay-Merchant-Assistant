@@ -1,0 +1,1 @@
+{"mcpServers":{"xpay-merchant-assistant":{"url":"https://app-x-pay.llc/merchant-mcp","headers":{"Authorization":"Bearer ${XPAY_FACILITATOR_KEY}","X-XPay-Receiving-Wallet":"${XPAY_RECEIVING_WALLET}"}}}}
