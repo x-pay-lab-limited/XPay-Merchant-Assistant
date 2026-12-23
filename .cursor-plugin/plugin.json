@@ -1,0 +1,22 @@
+{
+  "name": "xpay-merchant-assistant",
+  "version": "1.0.0",
+  "description": "XPay Merchant Assistant: create merchant-scoped Base USDC checkout links and check confirmed receipts. Customer wallet approval required; no autonomous signing.",
+  "author": {
+    "name": "X PAY LAB LIMITED",
+    "email": "support@x-pay.llc",
+    "url": "https://x-pay.llc/"
+  },
+  "homepage": "https://app-x-pay.llc/merchant-connector/",
+  "license": "MIT",
+  "keywords": [
+    "xpay",
+    "merchant",
+    "payments",
+    "x402",
+    "usdc"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json",
+  "repository": "https://github.com/x-pay-lab-limited/XPay-Merchant-Assistant"
+}
